@@ -1,0 +1,22 @@
+{
+  "id": 6,
+  "name": "Dragon's Keep",
+  "description": "The endgame stronghold. Multi-phase boss Kaelthas switches attack patterns at 50% HP. The best loot drops here.",
+  "level_min": 71,
+  "level_max": 85,
+  "monsters": [
+    {"name": "Dragonkin Brute",    "hp": 580, "str": 50, "end": 40, "agi": 22, "int": 10, "luck": 12, "weapon_bonus": 44, "mp": 20},
+    {"name": "Dragon Cultist",     "hp": 520, "str": 36, "end": 30, "agi": 34, "int": 52, "luck": 18, "weapon_bonus": 28, "mp": 100},
+    {"name": "Elite Dragon Knight","hp": 640, "str": 52, "end": 46, "agi": 28, "int": 20, "luck": 14, "weapon_bonus": 48, "mp": 40},
+    {"name": "Wyvern Guard",       "hp": 600, "str": 44, "end": 38, "agi": 40, "int": 16, "luck": 16, "weapon_bonus": 40, "mp": 30},
+    {"name": "Draconic Mage",      "hp": 550, "str": 30, "end": 28, "agi": 32, "int": 60, "luck": 20, "weapon_bonus": 22, "mp": 120}
+  ],
+  "boss": {
+    "name": "Kaelthas the Undying",
+    "hp": 8500, "str": 60, "end": 52, "agi": 44, "int": 58, "luck": 26,
+    "weapon_bonus": 56, "mp": 150,
+    "description": "The immortal dragon lord. At 50% HP his power doubles and attack patterns change.",
+    "respawn_seconds": 3600,
+    "phase_2_trigger": 0.5
+  }
+}

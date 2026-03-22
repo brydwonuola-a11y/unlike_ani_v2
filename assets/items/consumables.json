@@ -1,0 +1,13 @@
+{
+  "health_potion":      {"name":"Health Potion",      "description":"Restores 50 HP instantly.",         "item_type":"consumable","rarity":"common",   "price":30,  "sell_price":12, "shop":"all","effect":{"heal_hp":50}},
+  "mana_potion":        {"name":"Mana Potion",        "description":"Restores 30 MP instantly.",         "item_type":"consumable","rarity":"common",   "price":30,  "sell_price":12, "shop":"all","effect":{"heal_mp":30}},
+  "elixir":             {"name":"Elixir",             "description":"Restores 80 HP and 50 MP.",         "item_type":"consumable","rarity":"uncommon", "price":80,  "sell_price":32, "shop":"all","effect":{"heal_hp":80,"heal_mp":50}},
+  "mega_potion":        {"name":"Mega Potion",        "description":"Restores 150 HP instantly.",        "item_type":"consumable","rarity":"uncommon", "price":120, "sell_price":48, "shop":"all","effect":{"heal_hp":150}},
+  "full_restore":       {"name":"Full Restore",       "description":"Fully restores HP and MP.",         "item_type":"consumable","rarity":"rare",     "price":400, "sell_price":160,"shop":"all","effect":{"heal_hp":99999,"heal_mp":99999}},
+  "antidote":           {"name":"Antidote",           "description":"Cures Poison and Bleed status.",    "item_type":"consumable","rarity":"common",   "price":25,  "sell_price":10, "shop":"all","effect":{"cure_status":["Poison","Bleed"]}},
+  "wolf_fang":          {"name":"Wolf Fang",          "description":"A crafting material from wolves.",  "item_type":"material",  "rarity":"common",   "price":null,"sell_price":8,  "shop":null, "effect":{}},
+  "shadow_essence":     {"name":"Shadow Essence",     "description":"Dark liquid from Shadow Lurkers.",  "item_type":"material",  "rarity":"uncommon", "price":null,"sell_price":30, "shop":null, "effect":{}},
+  "dragon_scale_shard": {"name":"Dragon Scale Shard", "description":"A fragment of dragon scale.",      "item_type":"material",  "rarity":"rare",     "price":null,"sell_price":150,"shop":null, "effect":{}},
+  "skill_shard_common": {"name":"Skill Shard",        "description":"Crystallised skill energy. Combine 3 for a Rare tome.","item_type":"material","rarity":"uncommon","price":null,"sell_price":60,"shop":null,"effect":{}},
+  "enhancement_stone":  {"name":"Enhancement Stone",  "description":"Upgrades weapons/armor by +1 (max +3).", "item_type":"material","rarity":"rare","price":null,"sell_price":100,"shop":null,"effect":{}}
+}

@@ -1,0 +1,21 @@
+{
+  "id": 4,
+  "name": "The Sunken Vaults",
+  "description": "Flooded ruins of an ancient civilisation. Enemies have extremely high END — magic and piercing builds dominate.",
+  "level_min": 41,
+  "level_max": 55,
+  "monsters": [
+    {"name": "Vault Sentinel",   "hp": 280, "str": 28, "end": 35, "agi": 8,  "int": 6,  "luck": 4,  "weapon_bonus": 22, "mp": 0},
+    {"name": "Drowned Specter",  "hp": 240, "str": 20, "end": 24, "agi": 18, "int": 30, "luck": 10, "weapon_bonus": 12, "mp": 60},
+    {"name": "Bone Colossus",    "hp": 340, "str": 34, "end": 30, "agi": 6,  "int": 5,  "luck": 3,  "weapon_bonus": 28, "mp": 0},
+    {"name": "Rune Golem",       "hp": 310, "str": 26, "end": 38, "agi": 7,  "int": 15, "luck": 5,  "weapon_bonus": 20, "mp": 30},
+    {"name": "Cursed Archivist", "hp": 265, "str": 22, "end": 20, "agi": 14, "int": 40, "luck": 12, "weapon_bonus": 14, "mp": 80}
+  ],
+  "boss": {
+    "name": "The Architect",
+    "hp": 2800, "str": 38, "end": 44, "agi": 16, "int": 42, "luck": 14,
+    "weapon_bonus": 32, "mp": 100,
+    "description": "The original builder of the vaults — now a deathless construct of his own design.",
+    "respawn_seconds": 3600
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "hp_regen": {
+    "name": "Regeneration", "description": "Passively restores 5 HP at the end of each combat round.",
+    "type": "passive", "rarity": "common", "hp_regen_per_turn": 5, "price": 120, "shop": "general"
+  },
+  "mp_regen": {
+    "name": "Arcane Flow", "description": "Passively restores +3 extra MP per round on top of base regen.",
+    "type": "passive", "rarity": "common", "mp_regen_bonus": 3, "price": 120, "shop": "general"
+  },
+  "iron_will": {
+    "name": "Iron Will", "description": "Permanently increases max HP by 30.",
+    "type": "passive", "rarity": "common", "hp_bonus": 30, "price": 150, "shop": "general"
+  },
+  "arcane_reserves": {
+    "name": "Arcane Reserves", "description": "Permanently increases max MP by 20.",
+    "type": "passive", "rarity": "common", "mp_bonus": 20, "price": 150, "shop": "general"
+  },
+  "damage_boost": {
+    "name": "Warrior's Edge", "description": "Adds +5 to all physical damage dealt.",
+    "type": "passive", "rarity": "uncommon", "dmg_bonus": 5, "price": 300, "shop": "general"
+  },
+  "magic_ward": {
+    "name": "Magic Ward", "description": "Reduces incoming magical damage by 10%.",
+    "type": "passive", "rarity": "uncommon", "magic_resist": 0.10, "price": 320, "shop": "general"
+  },
+  "shadow_veil": {
+    "name": "Shadow Veil", "description": "Increases evasion chance by a flat 8%.",
+    "type": "passive", "rarity": "rare", "evasion_bonus": 0.08, "price": null, "shop": null
+  },
+  "bloodthirst": {
+    "name": "Bloodthirst", "description": "Heals 10% of all physical damage dealt as HP.",
+    "type": "passive", "rarity": "rare", "lifesteal_pct": 0.10, "price": null, "shop": null
+  },
+  "lucky_star": {
+    "name": "Lucky Star", "description": "Increases critical hit chance by a flat 10%.",
+    "type": "passive", "rarity": "rare", "crit_bonus": 0.10, "price": null, "shop": null
+  },
+  "ancient_resilience": {
+    "name": "Ancient Resilience", "description": "Reduces all incoming damage by 15%.",
+    "type": "passive", "rarity": "epic", "dmg_reduction_bonus": 0.15, "price": null, "shop": null
+  },
+  "death_defiance": {
+    "name": "Death Defiance", "description": "Once per combat, survive a killing blow with 1 HP.",
+    "type": "passive", "rarity": "legendary", "survive_fatal": true, "price": null, "shop": null
+  }
+}

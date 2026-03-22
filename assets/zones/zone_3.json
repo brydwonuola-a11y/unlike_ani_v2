@@ -1,0 +1,21 @@
+{
+  "id": 3,
+  "name": "Ashfield Wastes",
+  "description": "A scorched wasteland. Fire-immune enemies dominate. INT magic users with ice spells deal massive bonus damage here.",
+  "level_min": 26,
+  "level_max": 40,
+  "monsters": [
+    {"name": "Ember Hound",    "hp": 145, "str": 22, "end": 14, "agi": 17, "int": 6,  "luck": 8,  "weapon_bonus": 14, "mp": 10},
+    {"name": "Ash Revenant",   "hp": 165, "str": 18, "end": 18, "agi": 12, "int": 20, "luck": 6,  "weapon_bonus": 10, "mp": 40},
+    {"name": "Molten Crawler", "hp": 195, "str": 25, "end": 22, "agi": 8,  "int": 4,  "luck": 4,  "weapon_bonus": 18, "mp": 0},
+    {"name": "Flame Imp",      "hp": 130, "str": 16, "end": 10, "agi": 20, "int": 25, "luck": 12, "weapon_bonus": 8,  "mp": 50},
+    {"name": "Scorched Knight","hp": 180, "str": 24, "end": 20, "agi": 14, "int": 8,  "luck": 6,  "weapon_bonus": 16, "mp": 15}
+  ],
+  "boss": {
+    "name": "Cinderlord Mael",
+    "hp": 1200, "str": 32, "end": 26, "agi": 20, "int": 35, "luck": 14,
+    "weapon_bonus": 24, "mp": 80,
+    "description": "A warlord consumed by his own elemental power, his armour now fused with flame.",
+    "respawn_seconds": 3600
+  }
+}

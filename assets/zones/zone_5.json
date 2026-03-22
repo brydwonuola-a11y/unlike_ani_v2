@@ -1,0 +1,21 @@
+{
+  "id": 5,
+  "name": "Storm Peak",
+  "description": "A mountain fortress battered by perpetual storms. Enemies have high AGI and evasion. High LUCK builds shine here.",
+  "level_min": 56,
+  "level_max": 70,
+  "monsters": [
+    {"name": "Thunder Hawk",        "hp": 380, "str": 32, "end": 20, "agi": 38, "int": 12, "luck": 16, "weapon_bonus": 26, "mp": 20},
+    {"name": "Storm Warden",        "hp": 420, "str": 36, "end": 28, "agi": 30, "int": 20, "luck": 14, "weapon_bonus": 30, "mp": 45},
+    {"name": "Gale Wraith",         "hp": 360, "str": 28, "end": 18, "agi": 42, "int": 35, "luck": 18, "weapon_bonus": 20, "mp": 70},
+    {"name": "Fallen Templar",      "hp": 460, "str": 40, "end": 34, "agi": 24, "int": 16, "luck": 10, "weapon_bonus": 34, "mp": 30},
+    {"name": "Lightning Elemental", "hp": 390, "str": 24, "end": 22, "agi": 36, "int": 44, "luck": 20, "weapon_bonus": 18, "mp": 90}
+  ],
+  "boss": {
+    "name": "Stormcaller Rhen",
+    "hp": 4500, "str": 42, "end": 34, "agi": 46, "int": 48, "luck": 22,
+    "weapon_bonus": 36, "mp": 120,
+    "description": "A storm mage who fused himself with the peak's eternal tempest to become unkillable.",
+    "respawn_seconds": 3600
+  }
+}

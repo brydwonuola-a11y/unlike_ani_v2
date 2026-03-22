@@ -1,0 +1,79 @@
+{
+  "slash": {
+    "name": "Slash", "description": "A swift physical strike dealing moderate damage.",
+    "type": "physical", "rarity": "common", "mp_cost": 5, "power": 8, "price": 50, "shop": "general"
+  },
+  "shield_bash": {
+    "name": "Shield Bash", "description": "Bashes the enemy with your shield, dealing damage and applying Stun.",
+    "type": "physical", "rarity": "common", "mp_cost": 8, "power": 6, "price": 60, "shop": "general",
+    "status": {"type": "Stun", "damage": 0, "duration": 1}
+  },
+  "minor_heal": {
+    "name": "Minor Heal", "description": "Restores 25 HP mid-combat.",
+    "type": "heal", "rarity": "common", "mp_cost": 10, "heal_amount": 25, "power": 0, "price": 80, "shop": "general"
+  },
+  "power_strike": {
+    "name": "Power Strike", "description": "A heavy blow sacrificing speed for massive physical damage.",
+    "type": "physical", "rarity": "common", "mp_cost": 8, "power": 20, "price": 90, "shop": "general"
+  },
+  "magic_bolt": {
+    "name": "Magic Bolt", "description": "A quick magical projectile that bypasses physical armour.",
+    "type": "magic", "rarity": "common", "mp_cost": 10, "power": 14, "price": 100, "shop": "general"
+  },
+  "bleed_strike": {
+    "name": "Bleed Strike", "description": "Inflicts a deep wound causing the target to Bleed for 3 turns.",
+    "type": "physical", "rarity": "uncommon", "mp_cost": 14, "power": 12, "price": 250, "shop": "general",
+    "status": {"type": "Bleed", "damage": 8, "duration": 3}
+  },
+  "fireball": {
+    "name": "Fireball", "description": "Hurls a ball of flame dealing magic damage and applying Burn.",
+    "type": "magic", "rarity": "uncommon", "mp_cost": 16, "power": 28, "price": 300, "shop": "general",
+    "status": {"type": "Burn", "damage": 10, "duration": 2}
+  },
+  "iron_skin": {
+    "name": "Iron Skin", "description": "Temporarily hardens your skin, reducing incoming damage.",
+    "type": "buff", "rarity": "uncommon", "mp_cost": 18, "power": 0, "price": 280, "shop": "general"
+  },
+  "shadow_step": {
+    "name": "Shadow Step", "description": "Teleports behind the enemy for a guaranteed critical hit.",
+    "type": "physical", "rarity": "rare", "mp_cost": 22, "power": 18, "guaranteed_crit": true, "price": null, "shop": null
+  },
+  "chain_lightning": {
+    "name": "Chain Lightning", "description": "Calls down a bolt dealing magic damage and applying Paralysis.",
+    "type": "magic", "rarity": "rare", "mp_cost": 25, "power": 35, "price": null, "shop": null,
+    "status": {"type": "Paralysis", "damage": 5, "duration": 2}
+  },
+  "berserker_rage": {
+    "name": "Berserker Rage", "description": "Enters a frenzy, gaining massive damage at the cost of all defence.",
+    "type": "physical", "rarity": "rare", "mp_cost": 28, "power": 55, "price": null, "shop": null
+  },
+  "dark_pact": {
+    "name": "Dark Pact", "description": "Sacrifices 20% of current HP to deal massive magic damage.",
+    "type": "magic", "rarity": "epic", "mp_cost": 35, "power": 70, "self_damage_pct": 0.20, "price": null, "shop": null
+  },
+  "time_warp": {
+    "name": "Time Warp", "description": "Distorts time, granting an extra turn immediately.",
+    "type": "utility", "rarity": "epic", "mp_cost": 40, "power": 0, "extra_turn": true, "price": null, "shop": null
+  },
+  "meteor": {
+    "name": "Meteor", "description": "Calls down a catastrophic meteor dealing devastating AoE magic damage.",
+    "type": "magic", "rarity": "epic", "mp_cost": 45, "power": 95, "price": null, "shop": null,
+    "status": {"type": "Burn", "damage": 15, "duration": 3}
+  },
+  "bark_shield": {
+    "name": "Bark Shield", "description": "Summons a magical bark barrier that absorbs the next hit.",
+    "type": "buff", "rarity": "uncommon", "mp_cost": 20, "power": 0, "absorb_hit": true, "price": null, "shop": null
+  },
+  "soul_harvest": {
+    "name": "Soul Harvest", "description": "Tears the soul from an enemy below 30% HP, instantly killing them.",
+    "type": "magic", "rarity": "legendary", "mp_cost": 55, "power": 200, "execute_threshold": 0.30, "price": null, "shop": null
+  },
+  "divine_aegis": {
+    "name": "Divine Aegis", "description": "Wraps you in divine light — untargetable for 2 turns, regenerating HP.",
+    "type": "buff", "rarity": "legendary", "mp_cost": 60, "power": 0, "invulnerable_turns": 2, "heal_amount": 80, "price": null, "shop": null
+  },
+  "ragnarok": {
+    "name": "Ragnarok", "description": "The end of all things. Deals true damage equal to 80% of the enemy's MAX HP.",
+    "type": "magic", "rarity": "legendary", "mp_cost": 80, "power": 0, "true_damage_pct": 0.80, "price": null, "shop": null
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": 2,
+  "name": "Shadow Caverns",
+  "description": "Damp tunnels filled with stealthy predators. First introduction to status effects — Blind and Chill.",
+  "level_min": 11,
+  "level_max": 25,
+  "monsters": [
+    {"name": "Cave Bat",        "hp": 65,  "str": 9,  "end": 5,  "agi": 16, "int": 2, "luck": 6,  "weapon_bonus": 3,  "mp": 0},
+    {"name": "Shadow Lurker",   "hp": 80,  "str": 13, "end": 7,  "agi": 14, "int": 4, "luck": 8,  "weapon_bonus": 6,  "mp": 10},
+    {"name": "Stone Golem",     "hp": 120, "str": 16, "end": 20, "agi": 4,  "int": 2, "luck": 2,  "weapon_bonus": 10, "mp": 0},
+    {"name": "Dark Elf Rogue",  "hp": 75,  "str": 14, "end": 9,  "agi": 18, "int": 8, "luck": 10, "weapon_bonus": 8,  "mp": 20},
+    {"name": "Venomfang Snake", "hp": 70,  "str": 11, "end": 6,  "agi": 15, "int": 1, "luck": 5,  "weapon_bonus": 5,  "mp": 0}
+  ],
+  "boss": {
+    "name": "Hollow Wraith",
+    "hp": 580, "str": 20, "end": 16, "agi": 22, "int": 18, "luck": 10,
+    "weapon_bonus": 14, "mp": 50,
+    "description": "A specter of pure malice haunting these caverns for centuries.",
+    "respawn_seconds": 3600
+  }
+}
